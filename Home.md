@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html>
-,<title>This is a test for name input</title>
+<title>This is a test for name input</title>
 <body style="background-color:bisque;">
 <h1 style="background-color:blue;"> your full name</h1>
 <form
